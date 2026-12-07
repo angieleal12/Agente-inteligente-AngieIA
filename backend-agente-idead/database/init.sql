@@ -1,5 +1,5 @@
 -- Activamos la extensión vectorial para futuras búsquedas semánticas
-CREATE EXTENSION IF NOT EXISTS vector;
+--CREATE EXTENSION IF NOT EXISTS vector;
 
 -- 1. Base de conocimiento principal
 CREATE TABLE IF NOT EXISTS intenciones (
@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS intenciones (
     tag VARCHAR(100) UNIQUE NOT NULL,
     tema VARCHAR(50),
     respuesta TEXT NOT NULL,
-    embedding VECTOR(384),
+    embedding TEXT,
     activo BOOLEAN DEFAULT TRUE,
     creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     actualizado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
