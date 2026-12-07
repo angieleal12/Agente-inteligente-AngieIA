@@ -6,11 +6,11 @@ import {
   Eye,
   EyeOff,
   Lock,
-  Mail,
-  ShieldCheck,
+  Mail
 } from 'lucide-react';
 import { iniciarSesionAdmin } from '../../api/adminService';
 import { ThemeToggle } from '../shared/ThemeToggle';
+import logoUpmt from '../../assets/logo-upmt.png';
 
 export function LoginPage() {
   const [correo, setCorreo] = useState('');
@@ -42,15 +42,15 @@ export function LoginPage() {
       </div>
       <div className="w-full max-w-md bg-white rounded-2xl shadow-sm border border-slate-200 p-8">
         <div className="flex flex-col items-center text-center mb-6">
-          <div className="w-12 h-12 rounded-xl bg-[#009E6D]/10 text-[#009E6D] flex items-center justify-center mb-3">
-            <ShieldCheck className="w-6 h-6" />
-          </div>
+         <img
+            src={logoUpmt}
+            alt="UPMT - Unidad de Pedagogía y Mediaciones Tecnológicas"
+            className="login-brand-logo mb-4 h-20 w-auto object-contain"
+          />
+         
           <h1 className="text-xl font-semibold text-slate-900">
-            Panel Administrativo UPMT
+            Panel Administrativo
           </h1>
-          <p className="text-sm text-slate-500 mt-1">
-            Ingresa con tus credenciales para gestionar las consultas pendientes
-          </p>
         </div>
 
         {error && (
@@ -73,7 +73,7 @@ export function LoginPage() {
                 value={correo}
                 onChange={(e) => setCorreo(e.target.value)}
                 placeholder="admin@ut.edu.co"
-                className="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#009E6D] focus:border-[#009E6D]"
+                className="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-admin-green focus:border-admin-green"
               />
             </div>
           </div>
@@ -90,13 +90,13 @@ export function LoginPage() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full pl-9 pr-10 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#009E6D] focus:border-[#009E6D]"
+                className="w-full pl-9 pr-10 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-admin-green focus:border-admin-green"
               />
               <button
                 type="button"
                 onClick={() => setMostrarPassword((mostrar) => !mostrar)}
                 aria-label={mostrarPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#009E6D] rounded cursor-pointer"
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-admin-green rounded cursor-pointer"
               >
                 {mostrarPassword ? (
                   <EyeOff className="w-4 h-4" aria-hidden="true" />
@@ -110,7 +110,7 @@ export function LoginPage() {
           <button
             type="submit"
             disabled={cargando}
-            className="w-full py-2.5 px-4 rounded-lg bg-[#009E6D] hover:bg-[#00875D] disabled:opacity-60 text-white text-sm font-medium transition-colors cursor-pointer"
+            className="w-full py-2.5 px-4 rounded-lg bg-admin-green hover:bg-[#00875D] disabled:opacity-60 text-white text-sm font-medium transition-colors cursor-pointer"
           >
             {cargando ? 'Verificando...' : 'Ingresar'}
           </button>
@@ -119,7 +119,7 @@ export function LoginPage() {
         <div className="mt-3 text-center">
           <Link
             to="/admin/recuperar-password"
-            className="text-xs text-slate-500 hover:text-[#009E6D] transition-colors"
+            className="text-xs text-slate-500 hover:text-admin-green transition-colors"
           >
             ¿Olvidaste tu contraseña?
           </Link>
@@ -128,7 +128,7 @@ export function LoginPage() {
         <div className="mt-6 pt-4 border-t border-slate-100 text-center">
           <Link
             to="/"
-            className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-[#009E6D] transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-admin-green transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
             Volver al chat de docentes

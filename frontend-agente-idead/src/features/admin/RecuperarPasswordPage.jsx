@@ -82,7 +82,7 @@ export function RecuperarPasswordPage() {
       </div>
       <div className="w-full max-w-md bg-white rounded-2xl shadow-sm border border-slate-200 p-8">
         <div className="flex flex-col items-center text-center mb-6">
-          <div className="w-12 h-12 rounded-xl bg-[#009E6D]/10 text-[#009E6D] flex items-center justify-center mb-3">
+          <div className="w-12 h-12 rounded-xl bg-admin-green/10 text-admin-green flex items-center justify-center mb-3">
             {completado ? (
               <CheckCircle2 className="w-6 h-6" />
             ) : (
@@ -109,7 +109,7 @@ export function RecuperarPasswordPage() {
         )}
 
         {mensaje && (
-          <div className="mb-4 flex items-center gap-2 rounded-lg bg-[#009E6D]/10 border border-[#009E6D]/20 px-3 py-2.5 text-sm text-[#009E6D]">
+          <div className="mb-4 flex items-center gap-2 rounded-lg bg-admin-green/10 border border-admin-green/20 px-3 py-2.5 text-sm text-admin-green">
             <CheckCircle2 className="w-4 h-4 shrink-0" />
             <span>{mensaje}</span>
           </div>
@@ -134,7 +134,7 @@ export function RecuperarPasswordPage() {
                   value={correo}
                   onChange={(e) => setCorreo(e.target.value)}
                   placeholder="admin@ut.edu.co"
-                  className="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#009E6D] focus:border-[#009E6D]"
+                  className="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-admin-green focus:border-admin-green"
                 />
               </div>
             </div>
@@ -142,7 +142,7 @@ export function RecuperarPasswordPage() {
             <button
               type="submit"
               disabled={cargando}
-              className="w-full py-2.5 px-4 rounded-lg bg-[#009E6D] hover:bg-[#00875D] disabled:opacity-60 text-white text-sm font-medium transition-colors cursor-pointer"
+              className="w-full py-2.5 px-4 rounded-lg bg-admin-green hover:bg-[#00875D] disabled:opacity-60 text-white text-sm font-medium transition-colors cursor-pointer"
             >
               {cargando ? 'Enviando...' : 'Enviar código'}
             </button>
@@ -170,7 +170,7 @@ export function RecuperarPasswordPage() {
                   value={codigo}
                   onChange={(e) => setCodigo(e.target.value)}
                   placeholder="123456"
-                  className="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#009E6D] focus:border-[#009E6D]"
+                  className="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-admin-green focus:border-admin-green"
                 />
               </div>
             </div>
@@ -193,7 +193,7 @@ export function RecuperarPasswordPage() {
                   value={nuevaPassword}
                   onChange={(e) => setNuevaPassword(e.target.value)}
                   placeholder="Mínimo 8 caracteres"
-                  className="w-full pl-9 pr-10 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#009E6D] focus:border-[#009E6D]"
+                  className="w-full pl-9 pr-10 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-admin-green focus:border-admin-green"
                 />
                 <button
                   type="button"
@@ -203,7 +203,7 @@ export function RecuperarPasswordPage() {
                       ? 'Ocultar nueva contraseña'
                       : 'Mostrar nueva contraseña'
                   }
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#009E6D] rounded cursor-pointer"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-admin-green rounded cursor-pointer"
                 >
                   {mostrarNuevaPassword ? (
                     <EyeOff className="w-4 h-4" aria-hidden="true" />
@@ -232,7 +232,7 @@ export function RecuperarPasswordPage() {
                   value={confirmarPassword}
                   onChange={(e) => setConfirmarPassword(e.target.value)}
                   placeholder="Repite la nueva contraseña"
-                  className="w-full pl-9 pr-10 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#009E6D] focus:border-[#009E6D]"
+                  className="w-full pl-9 pr-10 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-admin-green focus:border-admin-green"
                 />
                 <button
                   type="button"
@@ -244,7 +244,7 @@ export function RecuperarPasswordPage() {
                       ? 'Ocultar confirmación de contraseña'
                       : 'Mostrar confirmación de contraseña'
                   }
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#009E6D] rounded cursor-pointer"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-admin-green rounded cursor-pointer"
                 >
                   {mostrarConfirmarPassword ? (
                     <EyeOff className="w-4 h-4" aria-hidden="true" />
@@ -258,7 +258,7 @@ export function RecuperarPasswordPage() {
             <button
               type="submit"
               disabled={cargando}
-              className="w-full py-2.5 px-4 rounded-lg bg-[#009E6D] hover:bg-[#00875D] disabled:opacity-60 text-white text-sm font-medium transition-colors cursor-pointer"
+              className="w-full py-2.5 px-4 rounded-lg bg-admin-green hover:bg-[#00875D] disabled:opacity-60 text-white text-sm font-medium transition-colors cursor-pointer"
             >
               {cargando ? 'Actualizando...' : 'Actualizar contraseña'}
             </button>
@@ -270,14 +270,14 @@ export function RecuperarPasswordPage() {
             <button
               type="button"
               onClick={volverASolicitud}
-              className="block w-full text-sm text-slate-500 hover:text-[#009E6D] transition-colors cursor-pointer"
+              className="block w-full text-sm text-slate-500 hover:text-admin-green transition-colors cursor-pointer"
             >
               Volver a solicitar el código
             </button>
           )}
           <Link
             to="/admin/login"
-            className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-[#009E6D] transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-admin-green transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
             Volver al inicio de sesión

@@ -90,7 +90,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
         {/* Encabezado */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200">
           <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-lg bg-[#009E6D]/10 text-[#009E6D]">
+            <div className="p-2 rounded-lg bg-admin-green/10 text-admin-green">
               <Brain className="w-5 h-5" />
             </div>
             <div>
@@ -105,7 +105,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
           <button
             type="button"
             onClick={onCerrar}
-            className="p-1.5 text-slate-400 transition-colors hover:text-[#009E6D] focus-visible:text-[#009E6D] focus-visible:scale-110 focus-visible:outline-none cursor-pointer"
+            className="p-1.5 text-slate-400 transition-colors hover:text-admin-green focus-visible:text-admin-green focus-visible:scale-110 focus-visible:outline-none cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -120,10 +120,10 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
                 setModo('existente');
                 setError('');
               }}
-              className={`-mb-px flex items-center justify-center gap-2 border-b-2 px-1 py-2 text-xs font-medium transition-colors cursor-pointer focus-visible:border-[#009E6D] focus-visible:outline-none ${
+              className={`-mb-px flex items-center justify-center gap-2 border-b-2 px-1 py-2 text-xs font-medium transition-colors cursor-pointer focus-visible:border-admin-green focus-visible:outline-none ${
                 modo === 'existente'
-                  ? 'border-[#009E6D] text-[#009E6D]'
-                  : 'border-transparent text-slate-600 hover:text-[#009E6D]'
+                  ? 'border-admin-green text-admin-green'
+                  : 'border-transparent text-slate-600 hover:text-admin-green'
               }`}
             >
               <Link2 className="w-4 h-4" />
@@ -135,10 +135,10 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
                 setModo('nueva');
                 setError('');
               }}
-              className={`-mb-px flex items-center justify-center gap-2 border-b-2 px-1 py-2 text-xs font-medium transition-colors cursor-pointer focus-visible:border-[#009E6D] focus-visible:outline-none ${
+              className={`-mb-px flex items-center justify-center gap-2 border-b-2 px-1 py-2 text-xs font-medium transition-colors cursor-pointer focus-visible:border-admin-green focus-visible:outline-none ${
                 modo === 'nueva'
-                  ? 'border-[#009E6D] text-[#009E6D]'
-                  : 'border-transparent text-slate-600 hover:text-[#009E6D]'
+                  ? 'border-admin-green text-admin-green'
+                  : 'border-transparent text-slate-600 hover:text-admin-green'
               }`}
             >
               <PlusCircle className="w-4 h-4" />
@@ -167,7 +167,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
                   <select
                     value={intencionId}
                     onChange={(e) => setIntencionId(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#009E6D]"
+                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-admin-green"
                     required
                   >
                     {intenciones.map((item) => (
@@ -198,7 +198,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
                   type="text"
                   value={patronExistente}
                   onChange={(e) => setPatronExistente(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#009E6D]"
+                  className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-admin-green"
                   placeholder="Ej: cómo importo un cuestionario"
                   required
                 />
@@ -215,7 +215,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
                     type="text"
                     value={tag}
                     onChange={(e) => setTag(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#009E6D]"
+                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-admin-green"
                     placeholder="Ej: importar_cuestionario"
                     required
                   />
@@ -228,7 +228,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
                     type="text"
                     value={tema}
                     onChange={(e) => setTema(e.target.value)}
-                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#009E6D]"
+                    className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-admin-green"
                     placeholder="Ej: evaluaciones"
                   />
                 </div>
@@ -242,7 +242,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
                   rows={3}
                   value={patronesTexto}
                   onChange={(e) => setPatronesTexto(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#009E6D]"
+                  className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-admin-green"
                   placeholder="Escribe una o varias formas en que el docente podría preguntar esto"
                   required
                 />
@@ -256,7 +256,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
                   rows={4}
                   value={respuesta}
                   onChange={(e) => setRespuesta(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#009E6D]"
+                  className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-admin-green"
                   placeholder="Redacta el paso a paso claro para Tu Aula Virtual..."
                   required
                 />
@@ -277,7 +277,7 @@ export function ModalAprendizaje({ consulta, onCerrar, onExito }) {
             <button
               type="submit"
               disabled={guardando}
-              className="px-1 py-2 text-xs font-medium text-[#009E6D] transition-colors hover:text-[#00875D] hover:underline focus-visible:underline underline-offset-4 focus-visible:outline-none disabled:opacity-50 cursor-pointer"
+              className="px-1 py-2 text-xs font-medium text-admin-green transition-colors hover:text-[#00875D] hover:underline focus-visible:underline underline-offset-4 focus-visible:outline-none disabled:opacity-50 cursor-pointer"
             >
               {guardando ? 'Entrenando agente...' : 'Guardar y entrenar'}
             </button>

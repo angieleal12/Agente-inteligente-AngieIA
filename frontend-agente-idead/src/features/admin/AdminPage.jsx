@@ -63,8 +63,9 @@ export function AdminPage() {
         <header className="flex flex-col gap-4 py-2 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h1 className="text-xl font-semibold text-slate-900">
-              Panel Administrativo UPMT
+              Panel Administrativo 
             </h1>
+            
             <p className="text-sm text-slate-500 mt-0.5">
               Gestión de consultas escaladas por docentes ({totalPendientes} pendientes de {total})
             </p>
@@ -74,7 +75,7 @@ export function AdminPage() {
             <button
               onClick={cargarConsultas}
               disabled={cargando}
-              className="inline-flex items-center gap-2 text-sm text-slate-600 transition-colors hover:text-[#009E6D] focus-visible:text-[#009E6D] focus-visible:underline disabled:opacity-50 cursor-pointer"
+              className="inline-flex items-center gap-2 text-sm text-slate-600 transition-colors hover:text-admin-green focus-visible:text-admin-green focus-visible:underline disabled:opacity-50 cursor-pointer"
             >
               <RefreshCw className={`w-4 h-4 ${cargando ? 'animate-spin' : ''}`} />
               Actualizar
@@ -101,10 +102,10 @@ export function AdminPage() {
             <button
               key={tab.id}
               onClick={() => setFiltroEstado(tab.id)}
-              className={`-mb-px border-b-2 px-1 py-2 text-sm transition-colors cursor-pointer focus-visible:border-[#009E6D] focus-visible:outline-none ${
+              className={`-mb-px border-b-2 px-1 py-2 text-sm transition-colors cursor-pointer focus-visible:border-admin-green focus-visible:outline-none ${
                 filtroEstado === tab.id
-                  ? 'border-[#009E6D] font-semibold text-[#009E6D]'
-                  : 'border-transparent text-slate-500 hover:text-[#009E6D]'
+                  ? 'border-admin-green font-semibold text-admin-green'
+                  : 'border-transparent text-slate-500 hover:text-admin-green'
               }`}
             >
               {tab.label}
@@ -182,7 +183,7 @@ export function AdminPage() {
                               Descartada
                             </span>
                           ) : (
-                            <span className="inline-flex items-center gap-1 text-xs font-medium text-[#009E6D]">
+                            <span className="inline-flex items-center gap-1 text-xs font-medium text-admin-green">
                               <CheckCircle2 className="w-3.5 h-3.5" />
                               Resuelta
                             </span>
@@ -194,7 +195,7 @@ export function AdminPage() {
                               <button
                                 type="button"
                                 onClick={() => setConsultaAEnseñar(item)}
-                                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#009E6D] transition-colors hover:text-[#00875D] hover:underline focus-visible:underline underline-offset-4 focus-visible:outline-none cursor-pointer"
+                                className="inline-flex items-center gap-1.5 text-xs font-medium text-admin-green transition-colors hover:text-[#00875D] hover:underline focus-visible:underline underline-offset-4 focus-visible:outline-none cursor-pointer"
                               >
                                 <Brain className="w-3.5 h-3.5" />
                                 Enseñar
