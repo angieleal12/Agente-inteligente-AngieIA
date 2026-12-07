@@ -62,20 +62,12 @@ CREATE TABLE IF NOT EXISTS usuarios_admin (
 CREATE TABLE IF NOT EXISTS tokens_recuperacion (
     id SERIAL PRIMARY KEY,
     usuario_id INTEGER NOT NULL REFERENCES usuarios_admin(id) ON DELETE CASCADE,
-    token_hash TEXT NOT NULL,
-    expira_en TIMESTAMP NOT NULL,
-    usado BOOLEAN DEFAULT FALSE,
-    creado_en TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
--- Taqbla para registrar los intentos de inicio de sesión fallidos y prevenir ataques de fuerza bruta
-CREATE TABLE IF NOT EXISTS tokens_recuperacion (
-    id SERIAL PRIMARY KEY,
-    usuario_id INTEGER NOT NULL REFERENCES usuarios_admin(id) ON DELETE CASCADE,
     token_hash VARCHAR(64) NOT NULL UNIQUE,
     expira_en TIMESTAMPTZ NOT NULL,
     usado BOOLEAN NOT NULL DEFAULT FALSE,
     creado_en TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS idx_tokens_recuperacion_hash
-    ON tokens_recuperacion (token_hash);
+CREATE INDEX IF NOT EXISTS idx_tokens_recuperacion_usuario_activo
+    ON tokens_recuperacion (usuario_id, expira_en)
+    WHERE usado = FALSE;
