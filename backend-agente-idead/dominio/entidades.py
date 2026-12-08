@@ -1,3 +1,5 @@
+"""Entidades del dominio y modelos de datos para el chat y el soporte."""
+
 from dataclasses import dataclass
 from typing import List, Optional
 from pydantic import BaseModel, Field

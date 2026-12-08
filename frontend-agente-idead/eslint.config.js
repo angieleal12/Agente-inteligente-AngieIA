@@ -1,3 +1,5 @@
+// Configuración de reglas de análisis estático (ESLint) para el proyecto React.
+
 import js from '@eslint/js'
 import globals from 'globals'
 import reactHooks from 'eslint-plugin-react-hooks'

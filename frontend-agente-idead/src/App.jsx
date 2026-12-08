@@ -1,3 +1,5 @@
+// Componente raíz que define las rutas entre el chat público y el panel administrativo.
+
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { ChatPage } from './features/chat/ChatPage';
 import { LoginPage } from './features/admin/LoginPage';

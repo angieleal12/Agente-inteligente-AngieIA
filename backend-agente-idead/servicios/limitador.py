@@ -1,3 +1,5 @@
+"""Configuración del limitador de peticiones por IP para proteger las rutas de la API."""
+
 from fastapi import Request
 from slowapi import Limiter
 from slowapi.util import get_remote_address

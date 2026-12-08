@@ -1,3 +1,5 @@
+"""Adaptador en PostgreSQL para la gestión de usuarios administradores y recuperación de clave."""
+
 from datetime import datetime
 from typing import Dict, Optional
 

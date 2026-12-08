@@ -1,3 +1,5 @@
+// Formulario bajo la tarjeta de soporte para ajustar y enviar una duda no resuelta a la UPMT.
+
 import { useState } from 'react';
 import { guardarConsultaPendiente } from '../../../api/agenteService';
 

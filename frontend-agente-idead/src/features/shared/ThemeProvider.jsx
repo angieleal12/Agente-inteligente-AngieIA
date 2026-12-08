@@ -1,3 +1,5 @@
+// Proveedor que guarda y aplica la preferencia de tema claro u oscuro en el navegador.
+
 import { useEffect, useMemo, useState } from 'react';
 import { ThemeContext } from './themeContext';
 

@@ -1,3 +1,5 @@
+"""Gestor de conexiones y sesiones hacia la base de datos PostgreSQL."""
+
 import os
 from contextlib import contextmanager
 from typing import Iterator

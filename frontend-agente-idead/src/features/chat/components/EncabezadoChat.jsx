@@ -1,3 +1,5 @@
+// Barra superior del chat con logos institucionales, botón de volver y cambio de tema.
+
 import { ArrowLeft } from 'lucide-react';
 import { InstitutionalLogos } from '../../shared/InstitutionalLogos';
 import { ThemeToggle } from '../../shared/ThemeToggle';

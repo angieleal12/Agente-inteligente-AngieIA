@@ -1,3 +1,5 @@
+"""Repositorio alterno para cargar el conocimiento del asistente desde archivos JSON locales."""
+
 import json
 from pathlib import Path
 from typing import Dict, List, Optional

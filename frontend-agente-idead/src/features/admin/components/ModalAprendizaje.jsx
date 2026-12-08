@@ -1,3 +1,5 @@
+// Ventana modal para asociar una duda a una intención existente o crear una respuesta nueva.
+
 import { useEffect, useState } from 'react';
 import { X, Brain, PlusCircle, Link2, AlertCircle } from 'lucide-react';
 import {

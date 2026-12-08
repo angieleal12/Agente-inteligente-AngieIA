@@ -1,3 +1,5 @@
+// Componente que muestra cada mensaje del docente o del asistente junto con tarjetas de soporte.
+
 import { User } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import { TarjetaSoporte } from './TarjetaSoporte';

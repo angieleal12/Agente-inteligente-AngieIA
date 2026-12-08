@@ -1,3 +1,5 @@
+// Hook personalizado para consultar, filtrar, actualizar y eliminar dudas desde el panel.
+
 import { useState, useEffect, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {

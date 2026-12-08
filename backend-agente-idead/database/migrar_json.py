@@ -1,3 +1,5 @@
+"""Script para migrar las intenciones y patrones de corpus_moodle.json a PostgreSQL."""
+
 import json
 from pathlib import Path
 from dotenv import load_dotenv

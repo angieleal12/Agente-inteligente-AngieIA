@@ -1,3 +1,5 @@
+// Componente que agrupa los logos oficiales de la Universidad del Tolima y el IDEAD.
+
 import logoUniversidad from '../../assets/UT.png';
 import logoIdead from '../../assets/idead.png';
 

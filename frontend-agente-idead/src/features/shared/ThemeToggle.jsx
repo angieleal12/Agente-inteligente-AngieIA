@@ -1,3 +1,5 @@
+// Botón interactivo para alternar entre modo claro y modo oscuro.
+
 import { Moon, Sun } from 'lucide-react';
 import { useTheme } from './useTheme';
 

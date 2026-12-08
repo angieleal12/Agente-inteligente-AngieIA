@@ -1,3 +1,5 @@
+"""Utilidades de limpieza, validación y normalización básica del texto de entrada."""
+
 import re
 import unicodedata
 from typing import Pattern

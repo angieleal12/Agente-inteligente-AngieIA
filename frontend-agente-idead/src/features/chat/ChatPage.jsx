@@ -1,3 +1,5 @@
+// Vista principal del chat para docentes con pantalla de bienvenida e hilo de conversación.
+
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { useChatAgente } from './hooks/useChatAgente';

@@ -1,3 +1,5 @@
+// Componente reutilizable para mostrar la imagen del avatar de Angie IA con respaldo visual.
+
 import { useState } from 'react';
 import { Bot } from 'lucide-react';
 import avatarAngie from '../../assets/angie-avatar.png';

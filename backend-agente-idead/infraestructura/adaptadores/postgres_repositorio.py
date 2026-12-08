@@ -1,3 +1,5 @@
+"""Adaptador en PostgreSQL para consultar y actualizar la base de conocimiento del agente."""
+
 from typing import Dict, List, Optional
 
 from dominio.entidades import ContactoSoporte, IntencionMoodle

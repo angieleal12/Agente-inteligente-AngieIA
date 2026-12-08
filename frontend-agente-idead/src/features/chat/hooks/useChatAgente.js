@@ -1,3 +1,5 @@
+// Hook que controla los mensajes de la sesión actual, el estado de carga y los errores de red.
+
 import { useState, useRef, useEffect } from 'react';
 import { enviarMensaje } from '../../../api/agenteService';
 

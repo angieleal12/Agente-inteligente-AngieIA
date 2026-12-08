@@ -1,3 +1,5 @@
+"""Interfaz base y estructuras de resultado para los clasificadores de intenciones."""
+
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from typing import List, Optional

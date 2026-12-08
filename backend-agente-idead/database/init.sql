@@ -1,3 +1,5 @@
+-- Esquema inicial de tablas en PostgreSQL para la base de conocimiento, consultas y administradores.
+
 -- Activamos la extensión vectorial para futuras búsquedas semánticas
 --CREATE EXTENSION IF NOT EXISTS vector;
 

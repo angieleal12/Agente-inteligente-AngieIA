@@ -1,3 +1,5 @@
+"""Servicio para generar y validar tokens JWT de sesión en el panel administrativo."""
+
 import os
 from datetime import datetime, timedelta, timezone
 from typing import Optional

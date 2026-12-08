@@ -1,3 +1,5 @@
+// Cliente HTTP para enviar mensajes al chat y escalar consultas no resueltas a la API.
+
 const API_URL = import.meta.env.VITE_API_URL
   || (import.meta.env.DEV ? 'http://localhost:8000/api' : '/api');
 

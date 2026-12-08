@@ -1,3 +1,5 @@
+// Hook auxiliar para leer y cambiar el tema visual desde cualquier componente.
+
 import { useContext } from 'react';
 import { ThemeContext } from './themeContext';
 

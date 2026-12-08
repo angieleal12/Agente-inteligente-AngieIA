@@ -1,3 +1,5 @@
+// Envoltorio de ruta que valida la sesión activa antes de mostrar el panel administrativo.
+
 import { Navigate } from 'react-router-dom';
 import { obtenerToken } from '../../../api/adminService';
 

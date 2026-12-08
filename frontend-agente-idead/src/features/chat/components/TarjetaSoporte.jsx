@@ -1,3 +1,5 @@
+// Tarjeta con los canales oficiales de contacto y horarios de atención de la UPMT.
+
 import { AlertCircle, Mail, PhoneCall, Clock } from 'lucide-react';
 
 export function TarjetaSoporte({ contacto }) {

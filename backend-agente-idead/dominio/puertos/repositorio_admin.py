@@ -1,3 +1,5 @@
+"""Contrato abstracto para consultar cuentas administrativas y códigos de recuperación."""
+
 from abc import ABC, abstractmethod
 from datetime import datetime
 from typing import Dict, Optional

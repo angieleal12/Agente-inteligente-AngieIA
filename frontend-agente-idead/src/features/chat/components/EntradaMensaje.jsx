@@ -1,3 +1,5 @@
+// Barra inferior con el campo de texto y botón de envío para escribir preguntas al asistente.
+
 import { Send } from 'lucide-react';
 
 export function EntradaMensaje({ valor, onChange, onSubmit, cargando }) {

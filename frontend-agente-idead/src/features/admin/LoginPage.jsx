@@ -1,3 +1,5 @@
+// Pantalla de inicio de sesión para los administradores de la UPMT.
+
 import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import {

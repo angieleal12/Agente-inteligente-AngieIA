@@ -1,3 +1,5 @@
+// Vista principal del panel administrativo para filtrar, gestionar y entrenar consultas escaladas.
+
 import { useState } from 'react';
 import {
   LogOut,

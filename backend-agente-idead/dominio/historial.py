@@ -1,3 +1,5 @@
+"""Estructuras para manejar los turnos y el contexto temporal de la conversación."""
+
 from dataclasses import dataclass
 from typing import Dict, List, Optional
 

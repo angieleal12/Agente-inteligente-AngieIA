@@ -1,3 +1,5 @@
+// Configuración de rutas y tema base para Tailwind CSS.
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [

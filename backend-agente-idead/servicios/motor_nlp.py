@@ -1,3 +1,5 @@
+"""Motor de procesamiento de texto y clasificación de intenciones del asistente."""
+
 from difflib import SequenceMatcher
 import re
 import threading

@@ -1,3 +1,5 @@
+"""Servicio principal que coordina cada consulta, los intentos fallidos y el soporte."""
+
 import time
 from typing import Optional
 

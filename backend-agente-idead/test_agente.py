@@ -1,3 +1,5 @@
+"""Pruebas automatizadas del motor NLP, la API y los flujos administrativos."""
+
 import asyncio
 import hashlib
 import importlib

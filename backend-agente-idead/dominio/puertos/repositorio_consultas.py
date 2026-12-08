@@ -1,3 +1,5 @@
+"""Contrato abstracto para registrar, listar y actualizar consultas escaladas por docentes."""
+
 from abc import ABC, abstractmethod
 from typing import Dict, List, Optional
 

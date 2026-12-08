@@ -1,3 +1,5 @@
+"""Contrato abstracto para leer y guardar intenciones, patrones y datos de soporte."""
+
 from abc import ABC, abstractmethod
 from typing import Dict, List, Optional
 from dominio.entidades import ContactoSoporte, IntencionMoodle

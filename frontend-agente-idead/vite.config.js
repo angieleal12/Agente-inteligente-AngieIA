@@ -1,3 +1,5 @@
+// Configuración del servidor de desarrollo y empaquetado con Vite.
+
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 

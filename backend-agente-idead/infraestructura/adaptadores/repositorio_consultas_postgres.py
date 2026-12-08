@@ -1,3 +1,5 @@
+"""Adaptador en PostgreSQL para el manejo de consultas pendientes en el panel."""
+
 from typing import Dict, List, Optional
 
 import psycopg2
